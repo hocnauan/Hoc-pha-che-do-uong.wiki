@@ -1,0 +1,9 @@
+Vừa mát giúp giải nhiệt mùa hè còn mang đến nhiều tác dụng đối với sức khỏe, học pha chế sinh tố trái cây là một hình thức tiếp thu các dưỡng chất bổ ích này cho cơ thể.
+
+Khi học pha chế, có rất nhiều loại hình chế biến trái cây thành các loại thứ uống thơm ngon, mới lạ không kém phần bổ dưỡng như: yogurt, nước ép, sinh tố … mà trong đó không thể nào không nhắc đến sinh tố trái cây. Nhưng cách học pha chế sinh tố trái cây ngon, đậm đà và đủ chất như thế nào là tốt nhất. Cùng tham khảo một vài kinh nghiệm của các chuyên gia về phương pháp pha chế đúng điệu nhé
+
+![Học pha chế đồ uống](http://beptruong.edu.vn/wp-content/uploads/2015/10/hoc-pha-che-nuoc-ep-nho.jpg)
+
+Để học pha chế sinh tố trái cây ngon, đầu tiên và cũng là quan trọng nhất đó là phải lựa chọn trái cây thật tươi, chín đều, không quá già dẫn đến úng, dập nát hoặc quá non dẫn đến mùi vị sinh tố kém đậm đà. Sau khi chọn được trái cây ưng ý, hãy ướp lạnh trước khi xay để từ đó, sinh tố sẽ có độ lạnh sâu, khi thưởng thức sẽ ngon hơn. Bên cạnh đó, hãy thử bổ sung vị chua từ nước chanh leo, cam, lựu…vào hỗn hợp sẽ làm cho sinh tố có hương vị hấp dẫn hơn rất nhiều. Cuối cùng, một trong những mẹo đặc biệt để công thức [day pha che](http://beptruong.edu.vn/hoc-pha-che/day-pha-che-thuc-uong-dac-biet/) sinh tố ngon hơn, đó là sử dụng đá được làm từ nước dừa và cho đá vào hỗn hợp sinh tố vào lần xay cuối, nhờ vậy, sinhtố sẽ không bị loãng nước do đá bị xay và tan chảy mà sẽ đặc sánh, mát lạnh và có vị ngọt dịu rất ngon.
+
+Mùa hè đến, sinh tố là một loại thức uống giải khát tuyệt vời vừa thơm ngon, bỏ dưỡng lại xua tan được cái nóng oi bức. Vậy nên vài công thức học pha chế sinh tố để bỏ túi thì rất cần thiết đấy bạn. Dựa trên các loại trái cây, bạn có thể chế biến ra ly sinh tố hoặc cũng có thể phối hợp các hương vị lại cùng nhau theo sở thích của bạn
